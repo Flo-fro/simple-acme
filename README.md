@@ -2,6 +2,7 @@
 A simple cross platform ACME client - for use with Let's Encrypt. Forked from [win-acme](http://github.com/win-acme/win-acme). Please check our [website](https://simple-acme.com/) for an up-to-date overview, documentation and downloads and don't forget to leave a ★ above!
 
 ![Screenshot](https://simple-acme.com/assets/screenshot.png)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FFlo-fro%2Fsimple-acme.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FFlo-fro%2Fsimple-acme?ref=badge_shield)
 
 # Support
 If have questions on how to use the program, first please check to see if your issue is covered in the [manual](https://simple-acme.com/manual/getting-started). If you can't find a solution that way, open a [discussion](https://github.com/orgs/simple-acme/discussions/new?category=q-a) in the Q&A section. Only open an [issue](https://github.com/simple-acme/simple-acme/issues) if you're reasonably sure that you've found a bug in the program, or your use case is not covered but would be a valueable new feature.
@@ -15,3 +16,7 @@ Is your business relying on this program to secure customer websites and perhaps
 <a href="https://github.com/simple-acme/simple-acme/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=simple-acme/simple-acme" />
 </a>
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FFlo-fro%2Fsimple-acme.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FFlo-fro%2Fsimple-acme?ref=badge_large)
